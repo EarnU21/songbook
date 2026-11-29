@@ -246,7 +246,7 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 /* ---------- "Something wrong?": a correction goes to Nik's Google Form, its answers to a Google Sheet ----------
    The form needs two questions, one for the song and one for the text; their entry ids go here. Without signal
    the note waits on the phone and goes out the next time the collection opens online. */
-const FEEDBACK = { form: '', song: '', text: '' };   // form: https://docs.google.com/forms/d/e/<id>/formResponse
+const FEEDBACK = { form: 'https://docs.google.com/forms/d/e/1FAIpQLScw6_yFPlAjgiSapj8uKDIuL5F7CNI2Zhh8Ck_QG2XtNTyBTA/formResponse', song: 'entry.1983449224', text: 'entry.736456959' };   // form: https://docs.google.com/forms/d/e/<id>/formResponse
 const fix = { box: document.getElementById('fix'), btn: document.getElementById('fixBtn'), form: document.getElementById('fixForm'),
               text: document.getElementById('fixText'), done: document.getElementById('fixDone') };
 function resetFix() {
