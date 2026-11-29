@@ -183,12 +183,20 @@
   .tm h4 ~ h4 { margin-top: 1rem; }
   .tm p { margin: 0 0 .45rem; }
   .tm .gloss { margin: 0 0 .2rem; }
+  /* "Something wrong?": a quiet button under the song that opens a text field */
+  .fix { margin: 1.6rem 0 0; }
+  .fix-btn { gap: .45em; display: inline-flex; height: auto; padding: .35rem .5rem; margin-left: -.5rem; color: var(--ink-soft); font-weight: 400; }
+  .fix-btn svg { width: 14px; height: 14px; }
+  #fixForm { margin-top: .4rem; }
+  #fixText { display: block; width: 100%; padding: .55rem .65rem; margin-bottom: .6rem; border: 0; border-radius: 8px; background: var(--well); font: 400 15px/1.4 var(--ui); resize: vertical; }
+  #fixText:focus { outline: 3.5px solid color-mix(in srgb, var(--accent) 55%, transparent); outline-offset: 0; background: var(--control); }
+  .fix-done { margin: .4rem 0 0; font: 400 14px/1.4 var(--ui); color: var(--ink-soft); }
   .foot { padding: 2rem 0 3rem; display: flex; justify-content: space-between; gap: 1rem; font: 400 14px/1.4 var(--ui); }
   .foot a { max-width: 48%; text-decoration: none; }
   .foot a:hover { text-decoration: underline; }
 
   @media print {
-    .bar, .foot, #audio, .links { display: none !important; }
+    .bar, .foot, #audio, .links, .fix { display: none !important; }
     body { background: #fff; color: #000; }
     details div { display: block; }
   }
@@ -263,6 +271,15 @@
       <div id="audio"></div>
     </header>
     <div id="song"></div>
+    <div class="fix" id="fix" hidden>
+      <button class="btn plain fix-btn" id="fixBtn" type="button" aria-expanded="false" aria-controls="fixForm">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 2.5l3 3-8 8H2.5v-3z"/></svg>Something wrong with the chords or words?</button>
+      <form id="fixForm" hidden>
+        <textarea id="fixText" rows="3" required placeholder="What should it be? For example: second line, the chord on “soul” is G, not F." aria-label="Your correction"></textarea>
+        <div class="sheet-btns"><button class="btn" id="fixCancel" type="button">Cancel</button><button class="btn primary" type="submit">Send</button></div>
+      </form>
+      <p class="fix-done" id="fixDone" hidden role="status"></p>
+    </div>
     <div id="texts"></div>
     <nav class="foot" id="foot" aria-label="Next and previous song"></nav>
   </article>

@@ -189,6 +189,7 @@ function renderPage() {
   const i = SONGS.indexOf(SONG), prev = SONGS[i - 1], next = SONGS[i + 1];
   document.getElementById('foot').innerHTML = (prev ? `<a href="#/${prev.slug}">← ${esc(prev.title)}</a>` : '<span></span>') + (next ? `<a href="#/${next.slug}">${esc(next.title)} →</a>` : '');
   renderKey(); renderSong();
+  resetFix();
 }
 
 /* ---------- The list ---------- */
@@ -241,6 +242,47 @@ async function stayAwake(on) {
   } catch (e) {}
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && SONG) stayAwake(true); });
+
+/* ---------- "Something wrong?": a correction goes to Nik's Google Form, its answers to a Google Sheet ----------
+   The form needs two questions, one for the song and one for the text; their entry ids go here. Without signal
+   the note waits on the phone and goes out the next time the collection opens online. */
+const FEEDBACK = { form: '', song: '', text: '' };   // form: https://docs.google.com/forms/d/e/<id>/formResponse
+const fix = { box: document.getElementById('fix'), btn: document.getElementById('fixBtn'), form: document.getElementById('fixForm'),
+              text: document.getElementById('fixText'), done: document.getElementById('fixDone') };
+function resetFix() {
+  fix.box.hidden = !FEEDBACK.form;
+  fix.form.hidden = true; fix.done.hidden = true; fix.btn.hidden = false;
+  fix.btn.setAttribute('aria-expanded', 'false');
+}
+async function sendFix(note) {
+  const body = new URLSearchParams({ [FEEDBACK.song]: note.song, [FEEDBACK.text]: note.text });
+  await fetch(FEEDBACK.form, { method: 'POST', mode: 'no-cors', body });   // Google gives no readable answer; a network error throws
+}
+async function sendWaiting() {
+  const waiting = store.get('mc-fixes') || [];
+  if (!FEEDBACK.form || !waiting.length || !navigator.onLine) return;
+  const left = [];
+  for (const note of waiting) { try { await sendFix(note); } catch (e) { left.push(note); } }
+  store.set('mc-fixes', left.length ? left : null);
+}
+fix.btn.onclick = () => { fix.btn.hidden = true; fix.form.hidden = false; fix.btn.setAttribute('aria-expanded', 'true'); fix.text.focus(); };
+document.getElementById('fixCancel').onclick = resetFix;
+fix.form.onsubmit = async e => {
+  e.preventDefault();
+  const text = fix.text.value.trim();
+  if (!text) return;
+  const key = document.getElementById('keyOut').textContent;
+  const note = { song: `${SONG.title} (${SONG.slug}, shown in ${key}${state.capo ? ', capo ' + state.capo : ''})`, text };
+  let sent = false;
+  try { if (navigator.onLine) { await sendFix(note); sent = true; } } catch (err) {}
+  if (!sent) store.set('mc-fixes', [...(store.get('mc-fixes') || []), note]);
+  fix.text.value = '';
+  fix.form.hidden = true;
+  fix.done.textContent = sent ? 'Thank you! Nik will have a look.' : 'Thank you! No signal right now, so it goes out the next time you are online.';
+  fix.done.hidden = false;
+};
+addEventListener('online', sendWaiting);
+sendWaiting();
 
 /* ---------- Which page: #/slug is a song, anything else the list ---------- */
 let listScroll = 0;
