@@ -1,0 +1,11 @@
+title: I Am
+key: B
+note: by Juri de Marco
+
+# Refrain
+[B]I am here, I am [D#m]free,
+[F#]this is all I'll [C#]ever [G#]be
+
+# Bridge
+[B]I'll ever be, I'll [D#m]ever be,
+[F#]I'll ever [C#]be (uh, [G#]uh).
