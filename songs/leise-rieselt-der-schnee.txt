@@ -1,0 +1,22 @@
+title: Leise rieselt der Schnee
+key: G
+note: Eduard Ebel
+% check: the chords are a suggestion (standard accompaniment) in the Nacht der Lichter sheet
+
+# 1. Strophe
+[G]Leise rieselt der [D]Schnee,
+[D7]still und starr ruht der [G]See,
+[C]weihnachtlich [G]glänzet der [Em]Wald:
+[Am]Freue dich, [D7]Christkind kommt [G]bald!
+
+# 2. Strophe
+[G]In den Herzen ist’s [D]warm,
+[D7]still schweigt Kummer und [G]Harm,
+[C]Sorge des [G]Lebens ver[Em]hallt:
+[Am]Freue dich, [D7]Christkind kommt [G]bald!
+
+# 3. Strophe
+[G]Bald ist heilige [D]Nacht,
+[D7]Chor der Engel er[G]wacht,
+[C]hört nur, wie [G]lieblich es [Em]schallt:
+[Am]Freue dich, [D7]Christkind kommt [G]bald!
