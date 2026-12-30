@@ -1,0 +1,30 @@
+title: Sanasi on lamppu / Gott, dein Wort
+key: Dm
+note: Taizé
+% the chords are derived from the voices in the score; it prints none. Am: open fifth A-E, no third written
+
+> 4/4, Viertel = 90. Die zweite Stimme setzt einen Takt später ein: „Sanasi on lamppu, lamppu“.
+
+# Suomi
+[Dm]Sanasi on lamppu, [Gm]valo aske[Dm]leilla[Am]ni,
+[Gm]sana[C]si [C7]on [F]lamp[Gm]pu, valo [C]as[Am]ke[Dm]leillani.
+
+# Deutsch
+[Dm]Gott, dein Wort erleuchte [Gm]stetig meinen [Dm]Lebens[Am]weg.
+[Gm]Gott, dein [C]Wort [C7]er[F]leuch[Gm]te stetig [C]mei[Am]nen [Dm]Lebensweg.
+
+=== Translation & Meaning
+Herkunft
+Sprache: Finnisch, mit der deutschen Fassung „Gott, dein Wort“
+Kultur: Christlich, ökumenisch: Gemeinschaft von Taizé (Burgund, Frankreich)
+Quelle: Psalm 119,105
+
+Wort für Wort
+sanasi – dein Wort
+on – ist
+lamppu – eine Lampe
+valo – ein Licht
+askeleillani – auf meinen Schritten
+
+Bedeutung
+Dein Wort ist eine Lampe, ein Licht auf meinen Schritten. Der Psalmvers bittet nicht um den ganzen Weg im Voraus, sondern vertraut darauf, dass immer genug Licht für den nächsten Schritt da ist.
