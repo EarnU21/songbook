@@ -1,6 +1,7 @@
 title: We've come a long way home
 key: Em
 note: by Nik Schreiner
+audio: audio/weve-come-a-long-way-home.m4a
 
 > The two parts can be sung over each other.
 
