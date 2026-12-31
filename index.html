@@ -132,6 +132,7 @@
   .install-btn small { display: block; font-weight: 400; opacity: .85; }
   .install-how { margin: .5rem 0 0; font: 400 14px/1.4 var(--ui); }
   .install-how svg { vertical-align: -3px; }
+  .install-copy { padding: .3em 0; font: inherit; color: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; }
 
   /* A song */
   /* not pinned: while playing, the whole screen belongs to the song */
@@ -219,7 +220,9 @@
       <button class="btn primary install-btn" id="installBtn" type="button">Add the collection to your home screen<small>It opens like an app and works offline.</small></button>
       <p class="install-how" id="installHow" hidden>On iPhone or iPad: tap the Share button
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11v9h12v-9"/></svg>
-        then <b>Add to Home Screen</b>.</p>
+        then <b>Add to Home Screen</b>.
+        <span id="installSafari" hidden><br>Not in the list? This browser may not offer it. Open this page in Safari instead.
+          <button class="install-copy" id="installCopy" type="button">Copy link</button></span></p>
     </section>
   </header>
   <div class="searchbar"><div class="wrap">

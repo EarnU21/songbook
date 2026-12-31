@@ -334,6 +334,12 @@ route();
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e; box.hidden = false; });
   addEventListener('appinstalled', () => { box.hidden = true; });
   if (ios) box.hidden = false;
+  // Brave on iPhone (it sets navigator.brave) and windows inside other apps have no "Add to Home Screen" in their share sheet
+  if (ios && (navigator.brave || !/Safari\//.test(navigator.userAgent))) document.getElementById('installSafari').hidden = false;
+  document.getElementById('installCopy').onclick = async e => {
+    const b = e.currentTarget, link = location.origin + location.pathname;
+    try { await navigator.clipboard.writeText(link); b.textContent = 'Link copied'; } catch (err) { b.replaceWith(link); }
+  };
   btn.onclick = async () => {
     if (prompt) { prompt.prompt(); const r = await prompt.userChoice; if (r.outcome === 'accepted') box.hidden = true; prompt = null; }
     else { how.hidden = !how.hidden; btn.setAttribute('aria-expanded', !how.hidden); }
