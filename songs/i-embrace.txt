@@ -1,9 +1,9 @@
 title: I embrace
 key: A#
+note: by Nik Schreiner · 2026, nach Silence-Retreat
 % key guessed from the first chord
 audio: audio/i-embrace.mp3
 
-Nik Schreiner, 2026 nach Silence-Retreat
 [A#] [C] [G]
 So long I lived in inner shelter
 [A#] [C] [G]

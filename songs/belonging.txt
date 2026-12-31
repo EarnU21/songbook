@@ -3,7 +3,7 @@ key: C
 capo: 2
 note: by Louka Ananda
 
-> The three parts can be sung over each other. The chords stay the same: C E Am G.
+> The three parts can be sung over each other. The chords stay the same.
 
 # Part 1
 [C]And I believe that [E]I belong,
