@@ -1,6 +1,6 @@
 {
-  "name": "Mantra Collection | Nik & Friends",
-  "short_name": "Mantras",
+  "name": "Songbook | Nik & Friends",
+  "short_name": "Songbook",
   "description": "Mantras and songs from singing circles: words and chords, in any key.",
   "start_url": "index.html",
   "scope": "./",

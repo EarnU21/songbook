@@ -1,4 +1,4 @@
-# Mantra Collection | Nik & Friends
+# Songbook | Nik & Friends
 
 A songbook for the phone: search, words and chords, transposing, capo, and it works without signal.
 The chord format, the transposing code and the offline worker come from Nathan Vanderpool's

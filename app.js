@@ -1,4 +1,4 @@
-/* Mantra Collection. The chord format, the music helpers (parsing, transposing, spelling) and the
+/* Songbook. The chord format, the music helpers (parsing, transposing, spelling) and the
    home-screen/offline pieces come from Nathan Vanderpool's Secret Songbook
    (github.com/NathanVanderpool/nathanvanderpool.com). One page shows every song from songs.js. */
 const SONGS = window.SONGS || [];
@@ -177,7 +177,7 @@ function textHTML(body) {
 }
 
 function renderPage() {
-  document.title = SONG.title + ' | Mantra Collection';
+  document.title = SONG.title + ' | Songbook';
   document.getElementById('title').textContent = SONG.title;
   const links = document.getElementById('links');
   links.innerHTML = SONG.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ');
@@ -294,7 +294,7 @@ function route() {
   document.getElementById('home').hidden = !!SONG;
   document.getElementById('page').hidden = !SONG;
   stayAwake(!!SONG);
-  if (!SONG) { document.title = 'Mantra Collection | Nik & Friends'; document.getElementById('audio').innerHTML = ''; scrollTo(0, listScroll); return; }
+  if (!SONG) { document.title = 'Songbook | Nik & Friends'; document.getElementById('audio').innerHTML = ''; scrollTo(0, listScroll); return; }
   const key = parsePitch(SONG.key || '');
   SONG_KEY = key ? key.pc : 0;
   MINOR = !!key && /^m(?!aj)/.test(SONG.key.slice(key.len));
@@ -319,7 +319,7 @@ route();
     if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) sheet.close();
   });
   copy.onclick = async () => { try { await navigator.clipboard.writeText(link); copy.textContent = 'Copied'; } catch (e) { copy.textContent = 'Could not copy'; } };
-  if (navigator.share) { send.hidden = false; send.onclick = () => navigator.share({ title: 'Mantra Collection | Nik & Friends', url: link }).catch(() => {}); }
+  if (navigator.share) { send.hidden = false; send.onclick = () => navigator.share({ title: 'Songbook | Nik & Friends', url: link }).catch(() => {}); }
 })();
 
 /* "Add to home screen": one tap on Android/Chrome; on iPhone Safari there's no button for it, so show the two steps.
