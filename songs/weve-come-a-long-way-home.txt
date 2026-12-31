@@ -5,7 +5,9 @@ note: by Nik Schreiner
 > The two parts can be sung over each other. The chords stay the same.
 
 # Part 1
-[Em]We've come [C]a long way [G]home [Dsus4] [D]
+[Em]We've come a long long way
+[C]long long way
+[G]long way hoo[Dsus4]ooo[D]ome
 
 # Part 2
 [Em]Halleluh Hallelujah
