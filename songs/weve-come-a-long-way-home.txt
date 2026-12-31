@@ -2,12 +2,12 @@ title: We've come a long way home
 key: Em
 note: by Nik Schreiner
 
-> The two parts can be sung over each other. The chords stay the same.
+> The two parts can be sung over each other.
 
 # Part 1
 [Em]We've come a long long way
 [C]long long way
-[G]long way hoo[Dsus4]ooo[D]ome
+[G]long way hoo[Dsus4]oooooo[D]oome
 
 # Part 2
 [Em]Halleluh Hallelujah
